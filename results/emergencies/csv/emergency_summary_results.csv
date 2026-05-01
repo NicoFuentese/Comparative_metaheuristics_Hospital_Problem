@@ -1,0 +1,5 @@
+algorithm,valid_simulations,makespan_min,makespan_median,makespan_avg,makespan_std,time_avg_s
+GA,50,933.66,1166.01,1178.57,107.19,43.72
+dPSO,50,1020.99,1166.31,1175.81,86.31,52.06
+SBOA,50,987.51,1147.32,1170.40,105.19,88.81
+dMShOA,50,1054.18,1183.76,1200.05,91.77,49.89

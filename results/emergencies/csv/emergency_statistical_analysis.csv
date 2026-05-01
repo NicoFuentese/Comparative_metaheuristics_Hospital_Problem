@@ -1,0 +1,7 @@
+algo_a,algo_b,n_a,n_b,mean_a,std_a,mean_b,std_b,u_stat,p_value,rank_biserial_r,effect_magnitude,is_significant,better_algo
+GA,dPSO,50.00,50.00,1178.57,107.19,1175.81,86.31,1259.00,≥0.05,-0.01,trivial,False,dPSO
+GA,SBOA,50.00,50.00,1178.57,107.19,1170.40,105.19,1343.00,≥0.05,-0.07,trivial,False,SBOA
+GA,dMShOA,50.00,50.00,1178.57,107.19,1200.05,91.77,1095.00,≥0.05,0.12,small,False,GA
+dPSO,SBOA,50.00,50.00,1175.81,86.31,1170.40,105.19,1332.00,≥0.05,-0.07,trivial,False,SBOA
+dPSO,dMShOA,50.00,50.00,1175.81,86.31,1200.05,91.77,1057.00,≥0.05,0.15,small,False,dPSO
+SBOA,dMShOA,50.00,50.00,1170.40,105.19,1200.05,91.77,1006.00,≥0.05,0.20,small,False,SBOA
